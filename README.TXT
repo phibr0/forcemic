@@ -1,6 +1,6 @@
-forcemic - switches the Mac's mic back when Bluetooth headphones take over.
+forcemic switches the Mac's mic back when Bluetooth headphones take over.
 
 build    swiftc -O forcemic.swift -o forcemic
-mic      set the name in forcemic.swift, then rebuild
-runs     ~/Library/LaunchAgents/local.forcemic.plist
+run      ./forcemic "Razer Seiren V3 Mini"
+login    ~/Library/LaunchAgents/local.forcemic.plist (set the mic name there)
 stop     launchctl bootout gui/$(id -u)/local.forcemic

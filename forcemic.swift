@@ -1,7 +1,11 @@
 import CoreAudio
 import Foundation
 
-let mic = "Razer Seiren V3 Mini"
+guard CommandLine.arguments.count == 2 else {
+    print("usage: forcemic <microphone name>")
+    exit(1)
+}
+let mic = CommandLine.arguments[1]
 let system = AudioObjectID(kAudioObjectSystemObject)
 
 func address(_ selector: AudioObjectPropertySelector) -> AudioObjectPropertyAddress {

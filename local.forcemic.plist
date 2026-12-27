@@ -7,6 +7,7 @@
     <key>ProgramArguments</key>
     <array>
         <string>/Users/phillipbronzel/Developer/forcemic/forcemic</string>
+        <string>Razer Seiren V3 Mini</string>
     </array>
     <key>RunAtLoad</key>
     <true/>
